@@ -1,0 +1,130 @@
+channel: factloop
+kicker: ECONOMICS · INDIA
+theme: ink
+voice: en-US-AndrewMultilingualNeural
+rate: +10%
+pronounce: {}
+scenes:
+- say: Your ₹1 coin actually costs MORE THAN ₹1 to make.
+  highlight:
+  - MORE THAN
+  - ₹1
+  bg: ink
+  layers:
+  - type: photo
+    query: Indian 1 Rupee coin new close up
+    frame: full
+    treatment: color
+    dim: 0.2
+  - type: headline
+    text: COSTLY COIN
+    font: display
+    size: 140
+    y: 800
+  - type: stamp
+    text: MORE THAN
+    at: MORE THAN
+    y: 1080
+    rotate: -8
+- say: Every government spends money to make its currency.
+  highlight:
+  - government spends
+  - currency
+  bg: paper
+  layers:
+  - type: photo
+    query: Indian minting facility interior machinery
+    frame: full
+    treatment: bw
+    dim: 0.25
+  - type: icon
+    name: building-bank
+    label: MAKING MONEY
+    size: 300
+    y: 900
+- say: A single ₹1 coin costs ₹1.11 to mint. That's an 11 paise loss per coin!
+  highlight:
+  - ₹1.11
+  - loss
+  bg: ink
+  layers:
+  - type: photo
+    query: hand holding multiple Indian 1 rupee coins
+    frame: full
+    treatment: color
+    dim: 0.2
+  - type: chips
+    items:
+    - ₹1.00 Value
+    - ₹1.11 Cost
+    cross: true
+    y: 900
+- say: Even the ₹2 coin costs ₹1.28 to produce. And a ₹5 coin needs ₹3.69.
+  highlight:
+  - ₹1.28
+  - ₹3.69
+  bg: paper
+  layers:
+  - type: photo
+    query: assorted Indian coins stack
+    frame: full
+    treatment: color
+    dim: 0.2
+  - type: bars
+    items:
+    - label: ₹1 Coin
+      value: 1.11
+    - label: ₹2 Coin
+      value: 1.28
+    - label: ₹5 Coin
+      value: 3.69
+    unit: ₹
+    y: 900
+- say: 'But here''s the twist: coins last decades, unlike paper notes that tear easily.'
+  highlight:
+  - TWIST
+  - last decades
+  bg: red
+  layers:
+  - type: photo
+    query: torn Indian currency note next to metal coin
+    frame: full
+    treatment: duotone
+    dim: 0.25
+  - type: icon
+    name: calendar
+    label: LONG LIFE
+    size: 300
+    y: 900
+- say: Should India stop minting small value coins, or are they essential?
+  highlight:
+  - stop minting
+  - essential
+  bg: ink
+  layers:
+  - type: split
+    left:
+      icon: x
+      label: STOP MINTING?
+    right:
+      icon: check
+      label: ESSENTIAL?
+    y: 900
+post_caption: Your ₹1 coin is actually a small investment... in loss! The economics of currency are wild! Should we keep making
+  coins that cost more than their value? Yes or No in comments! 👇
+hashtags:
+- '#IndianCurrency'
+- '#MoneyFacts'
+- '#CoinProduction'
+- '#RBI'
+- '#IndianEconomy'
+- '#FinanceFacts'
+sources:
+- https://www.indiatvnews.com/news/india/how-much-does-govt-spend-to-mint-one-rupee-coin-check-here-rbi-currency-notes-printing-cost-2024-12-06-966960
+- https://www.angelone.in/knowledge-center/share-market/cost-of-minting-1-rupee-coin
+- https://www.indiatoday.in/amp/india/story/govt-spends-rs-1-11-to-mint-a-re-1-coin-1402927-2018-12-06
+- https://indianeconomicinstitute.com/how-much-does-it-cost-the-reserve-bank-of-india-to-make-a-1-rupee-coin/
+- https://economictimes.indiatimes.com/wealth/save/the-hidden-cost-behind-indias-money-how-notes-and-coins-are-really-made/articleshow/105282496.cms
+- https://www.india.com/business/cost-of-minting-a-one-rupee-coin-is-more-than-its-face-value-the-cost-is-cost-of-making-rs-2-rs-10-rs-2000-is-7023363/
+- https://www.youtube.com/watch?v=k_l2jXz9sR4
+topic: Cost of Indian Coins
