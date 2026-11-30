@@ -1,0 +1,110 @@
+channel: factloop
+kicker: GLOBAL IMPACT · DEFENCE
+theme: ink
+voice: en-US-AndrewMultilingualNeural
+rate: +10%
+pronounce:
+  BrahMos: Brah-mos
+  Cyprus: Sy-prus
+scenes:
+- say: An Indian missile made Turkey complain to the UN!
+  highlight:
+  - Turkey
+  - UN
+  bg: ink
+  layers:
+  - type: photo
+    query: United Nations Security Council chamber
+    frame: full
+    treatment: dim
+  - type: stamp
+    text: UN COMPLAINT
+    at: complain
+    y: 1080
+    rotate: -8
+- say: Turkey lodged a UN complaint about India's BrahMos missile deal with Cyprus.
+  highlight:
+  - Turkey
+  - Cyprus
+  bg: paper
+  layers:
+  - type: photo
+    query: BrahMos missile launch test Indian army
+    frame: full
+    treatment: color
+  - type: chips
+    items:
+    - INDIA
+    - CYPRUS
+    y: 1100
+- say: BrahMos is the world's fastest operational supersonic cruise missile. It flies at Mach 3!
+  highlight:
+  - fastest
+  - Mach 3
+  bg: red
+  layers:
+  - type: photo
+    query: Supersonic jet breaking sound barrier
+    frame: full
+    treatment: dim
+  - type: counter
+    value: 3
+    suffix: ' Mach'
+    label: Speed
+    plain: false
+    y: 1080
+- say: It can launch from land, sea, and even fighter jets. It's 'fire-and-forget' accurate.
+  highlight:
+  - land
+  - sea
+  bg: ink
+  layers:
+  - type: photo
+    query: Indian Air Force Sukhoi-30MKI BrahMos missile launch
+    frame: full
+    treatment: dim
+  - type: icon
+    name: world
+    label: VERSATILE
+    size: 300
+    y: 700
+- say: BrahMos truly is a game-changer. But should India export such powerful weapons globally? Yes or No?
+  highlight:
+  - game-changer
+  - export
+  bg: paper
+  layers:
+  - type: split
+    left:
+      icon: check
+      label: 'YES'
+    right:
+      icon: x
+      label: 'NO'
+      accent: true
+    y: 800
+post_caption: India's BrahMos missile is making waves globally! Should India export this powerful weapon to more countries?
+  Tell us what you think in the comments!
+hashtags:
+- '#facts'
+- '#viralvideo'
+- '#india'
+- '#defence'
+- '#missile'
+- '#supersonic'
+- '#geopolitics'
+- '#un'
+- '#indiantech'
+sources:
+- Turkey flags security concerns at UNSC over possible sale of India's BrahMos to Cyprus
+- 'Why Türkiye Took Cyprus to UN: India''s BrahMos Missile Triggers Erdogan''s Alarm'
+- BrahMos - Wikipedia
+- BrahMos Aerospace
+- 'BrahMos Missile: Range, Speed of Worlds''s Fastest Supersonic Cruise Missile - Testbook'
+- 'BrahMos & Barak: Indian, Israeli Missiles for Turkey''s Adversaries Raise Alarm Bells in Ankara - EurAsian Times'
+- BrahMos - CSIS Missile Threat
+- What is the maximum speed of the BrahMos missile? - Quora
+- BrahMos Aerospace Pvt Ltd - Airforce Technology
+- 'BrahMos: All you need to know about India''s fastest cruise missile system amid Ind-Pak tensions | Today News - Mint'
+- 'The BrahMos Project: History and Outlook'
+topic: BrahMos Missile's Global Impact
