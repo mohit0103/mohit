@@ -1,0 +1,138 @@
+channel: factloop
+kicker: DEC 2026 · YOUR SAVINGS
+theme: ink
+voice: en-US-AndrewMultilingualNeural
+rate: +10%
+pronounce: {}
+scenes:
+- say: Your bank says 8%? Inflation is secretly shrinking your savings.
+  highlight:
+  - shrinking
+  bg: ink
+  layers:
+  - type: photo
+    query: Indian rupee currency notes pile
+    frame: full
+    treatment: duotone
+    dim: 0.2
+  - type: headline
+    text: HIDDEN COST
+    font: display
+    size: 140
+    y: 700
+  - type: stamp
+    text: SHRINKING
+    at: shrinking
+    y: 1080
+    rotate: -8
+  post_caption: Think your fixed deposit is growing? Inflation might be silently shrinking your money. Should banks clearly
+    show real returns? Yes or no!
+  hashtags:
+  - '#FinancialFacts'
+  - '#IndiaFinance'
+  - '#Inflation'
+  - '#Savings'
+  - '#RealReturns'
+  - '#IndianEconomy'
+  - '#MoneyMatters'
+  - '#PersonalFinance'
+  sources:
+  - India Inflation Rate - Trading Economics
+  - India's retail inflation hits two-year high of 6.09% as food prices rise - Down To Earth
+  - Press Release of CPI for October 2026 - Ministry of Statistics and Program Implementation
+  - India's Oct CPI Inflation Hits 2-Year High Of 6.09%|Is It A Macro Reset With Crude, Rupee Relief? - YouTube
+  - India Inflation, annual percent change in the CPI, September, 2026 - data, chart
+  - 'CPI Inflation Explained: India''s September 2026 Data & Key Numbers - YouTube'
+  - India's CPI Inflation rises to 3.21% in February 2026 - Canara Bank
+  - India's Inflation may stay high as festive and wedding demand builds
+- say: That 8% is 'nominal'. The 'real' interest rate is what matters.
+  highlight:
+  - real
+  bg: paper
+  layers:
+  - type: photo
+    query: Indian bank passbook or FD certificate
+    frame: print
+    treatment: color
+  - type: chips
+    items:
+    - NOMINAL
+    - REAL
+    cross: false
+    y: 1080
+- say: India's inflation rate is currently around 6% annually.
+  highlight:
+  - 6%
+  bg: red
+  layers:
+  - type: photo
+    query: Indian market with high prices, vegetables
+    frame: full
+    treatment: duotone
+    dim: 0.2
+  - type: counter
+    value: 6
+    suffix: '%'
+    label: INFLATION
+    y: 1080
+- say: This means your actual return after inflation is just 2%.
+  highlight:
+  - 2%
+  bg: paper
+  layers:
+  - type: photo
+    query: Indian family looking confused at grocery prices
+    frame: strip
+    treatment: bw
+  - type: stamp
+    text: ONLY 2%
+    at: 2%
+    y: 1080
+    rotate: 5
+- say: So, your money buys less and your purchasing power decreases over time.
+  highlight:
+  - less
+  bg: ink
+  layers:
+  - type: photo
+    query: empty wallet Indian rupee
+    frame: print
+    treatment: color
+  - type: icon
+    name: trending-down
+    label: LESS VALUE
+    size: 300
+    y: 1080
+- say: Should banks disclose real interest rates more clearly to investors?
+  highlight: []
+  bg: paper
+  layers:
+  - type: split
+    left:
+      icon: check
+      label: 'YES'
+    right:
+      icon: x
+      label: 'NO'
+      accent: true
+post_caption: Think your fixed deposit is growing? Inflation might be silently shrinking your money. Should banks clearly
+  show real returns? Yes or no!
+hashtags:
+- '#FinancialFacts'
+- '#IndiaFinance'
+- '#Inflation'
+- '#Savings'
+- '#RealReturns'
+- '#IndianEconomy'
+- '#MoneyMatters'
+- '#PersonalFinance'
+sources:
+- India Inflation Rate - Trading Economics
+- India's retail inflation hits two-year high of 6.09% as food prices rise - Down To Earth
+- Press Release of CPI for October 2026 - Ministry of Statistics and Program Implementation
+- India's Oct CPI Inflation Hits 2-Year High Of 6.09%|Is It A Macro Reset With Crude, Rupee Relief? - YouTube
+- India Inflation, annual percent change in the CPI, September, 2026 - data, chart
+- 'CPI Inflation Explained: India''s September 2026 Data & Key Numbers - YouTube'
+- India's CPI Inflation rises to 3.21% in February 2026 - Canara Bank
+- India's Inflation may stay high as festive and wedding demand builds
+topic: Inflation's Impact on Savings
